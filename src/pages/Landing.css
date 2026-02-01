@@ -1,0 +1,20 @@
+.landing-page {
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+}
+
+.hero-section {
+  background: linear-gradient(135deg, transparent 0%, rgba(0, 212, 255, 0.05) 100%);
+}
+
+.feature-card {
+  transition: all 0.3s ease;
+  transform: translateY(0);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.cta-section {
+  background: linear-gradient(135deg, transparent 0%, rgba(0, 212, 255, 0.03) 100%);
+}
